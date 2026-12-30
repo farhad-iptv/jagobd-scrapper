@@ -1,8 +1,8 @@
 {
   "source": "https://www.jagobd.com",
-  "total_channels": 150,
+  "total_channels": 151,
   "with_stream": 1,
-  "updated_at": "2026-12-30 08:18:01 UTC",
+  "updated_at": "2026-12-30 16:22:56 UTC",
   "channels": [
     {
       "name": "Ajker Patrika",
@@ -1711,6 +1711,21 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=sdfsdfgs&#038;host=1",
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": []
+    },
+    {
+      "name": "Nabir TV",
+      "page_url": "https://www.jagobd.com/nabir-tv",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2026/12/nabir-tv-170x170.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=nabirtvbd26&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
