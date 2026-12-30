@@ -1,8 +1,8 @@
 {
   "source": "https://www.jagobd.com",
-  "total_channels": 151,
+  "total_channels": 152,
   "with_stream": 1,
-  "updated_at": "2026-12-30 16:22:56 UTC",
+  "updated_at": "2026-12-30 22:17:51 UTC",
   "channels": [
     {
       "name": "Ajker Patrika",
@@ -103,6 +103,21 @@
       "debug": [
         "no_embed_iframe_found"
       ]
+    },
+    {
+      "name": "Amar Bangla 24",
+      "page_url": "https://www.jagobd.com/amar-bangla-24",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2026/12/amar-bangla-24-170x170.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=amarbangla&#038;host=1",
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": []
     },
     {
       "name": "Amar Desh",
@@ -770,21 +785,6 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=deentv&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
-      "name": "Desh Bangla TV",
-      "page_url": "https://www.jagobd.com/deshbanglatv",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2025/11/Deshbangla-TV-final--170x170.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=deshbangla247tv&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
@@ -1788,6 +1788,21 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=nexustv&#038;host=1",
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": []
+    },
+    {
+      "name": "NN24",
+      "page_url": "https://www.jagobd.com/nn24",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2026/12/nn24-260x146.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=deshbangla247tv&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
