@@ -1,24 +1,9 @@
 {
   "source": "https://www.jagobd.com",
-  "total_channels": 152,
+  "total_channels": 150,
   "with_stream": 1,
-  "updated_at": "2026-12-29 20:22:00 UTC",
+  "updated_at": "2026-12-30 01:27:18 UTC",
   "channels": [
-    {
-      "name": "7Star News",
-      "page_url": "https://www.jagobd.com/starnews",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/images-170x170.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=starnews&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
     {
       "name": "Ajker Patrika",
       "page_url": "https://www.jagobd.com/ajker-patrika",
@@ -206,21 +191,6 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=atnislamictv&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
-      "name": "ATN MusicLive TV",
-      "page_url": "https://www.jagobd.com/atnmusic",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2015/12/atnmusic-155x158.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=atnmusic&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
@@ -1982,21 +1952,6 @@
       ]
     },
     {
-      "name": "RTV Music",
-      "page_url": "https://www.jagobd.com/rtvmusic",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvmusic-155x158.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=rtvmusic&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
       "name": "RTVLive TV",
       "page_url": "https://www.jagobd.com/rtv",
       "logo": "https://www.jagobd.com/wp-content/uploads/2017/01/rtvbd-155x158.webp",
@@ -2143,6 +2098,21 @@
       "embed_url": null,
       "status": "ok",
       "method": "direct_on_page",
+      "error": null,
+      "debug": []
+    },
+    {
+      "name": "Star NewsLive TV",
+      "page_url": "https://www.jagobd.com/starnews",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2025/12/images-170x170.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=starnews&#038;host=1",
+      "status": "no_stream",
+      "method": null,
       "error": null,
       "debug": []
     },
