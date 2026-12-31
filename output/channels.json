@@ -2,7 +2,7 @@
   "source": "https://www.jagobd.com",
   "total_channels": 156,
   "with_stream": 1,
-  "updated_at": "2026-12-31 10:07:45 UTC",
+  "updated_at": "2026-12-31 17:53:35 UTC",
   "channels": [
     {
       "name": "Ajker Patrika",
@@ -1741,21 +1741,6 @@
     },
     {
       "name": "Music Bangla",
-      "page_url": "https://www.jagobd.com/musicbanglabd",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-152x170.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=musicbangla&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
-    {
-      "name": "Music Bangla",
       "page_url": "https://www.jagobd.com/musicbangla",
       "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/mb-170x170.webp",
       "categories": [
@@ -1764,6 +1749,21 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=musicbangla26&#038;host=1",
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": []
+    },
+    {
+      "name": "Music Bangla",
+      "page_url": "https://www.jagobd.com/musicbanglabd",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2024/12/musicbangla-152x170.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=musicbangla&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
