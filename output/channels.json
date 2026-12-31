@@ -1,8 +1,8 @@
 {
   "source": "https://www.jagobd.com",
-  "total_channels": 152,
+  "total_channels": 156,
   "with_stream": 1,
-  "updated_at": "2026-12-31 02:53:59 UTC",
+  "updated_at": "2026-12-31 10:07:45 UTC",
   "channels": [
     {
       "name": "Ajker Patrika",
@@ -260,6 +260,74 @@
       "name": "Bangla Tribune",
       "page_url": "https://www.jagobd.com/bangla-tribune",
       "logo": "https://www.jagobd.com/wp-content/uploads/2026/12/bangla-tribune-logo-260x170.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": null,
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": [
+        "no_embed_iframe_found"
+      ]
+    },
+    {
+      "name": "Bangla TV in Canada",
+      "page_url": "https://www.jagobd.com/bangla-tv-canada",
+      "logo": "",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": null,
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": [
+        "no_embed_iframe_found"
+      ]
+    },
+    {
+      "name": "Bangla TV in the Middle East",
+      "page_url": "https://www.jagobd.com/bangla-tv-middle-east",
+      "logo": "",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": null,
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": [
+        "no_embed_iframe_found"
+      ]
+    },
+    {
+      "name": "Bangla TV in the UK",
+      "page_url": "https://www.jagobd.com/bangla-tv-uk",
+      "logo": "",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": null,
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": [
+        "no_embed_iframe_found"
+      ]
+    },
+    {
+      "name": "Bangla TV in the USA",
+      "page_url": "https://www.jagobd.com/bangla-tv-usa",
+      "logo": "",
       "categories": [
         "bangla-channel"
       ],
