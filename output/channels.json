@@ -2,23 +2,8 @@
   "source": "https://www.jagobd.com",
   "total_channels": 156,
   "with_stream": 1,
-  "updated_at": "2027-01-01 19:50:11 UTC",
+  "updated_at": "2027-01-02 01:03:17 UTC",
   "channels": [
-    {
-      "name": "10Green TV",
-      "page_url": "https://www.jagobd.com/greentv",
-      "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv-155x155.webp",
-      "categories": [
-        "bangla-channel"
-      ],
-      "stream_url": null,
-      "stream_type": null,
-      "embed_url": "https://tvzz.jagobd.com/embed.php?u=green&#038;host=1",
-      "status": "no_stream",
-      "method": null,
-      "error": null,
-      "debug": []
-    },
     {
       "name": "Ajker Patrika",
       "page_url": "https://www.jagobd.com/ajker-patrika",
@@ -1163,6 +1148,21 @@
       "stream_url": null,
       "stream_type": null,
       "embed_url": "https://tvzz.jagobd.com/embed.php?u=globalbdd&#038;host=1",
+      "status": "no_stream",
+      "method": null,
+      "error": null,
+      "debug": []
+    },
+    {
+      "name": "Green TV",
+      "page_url": "https://www.jagobd.com/greentv",
+      "logo": "https://www.jagobd.com/wp-content/uploads/2022/12/green-tv-155x155.webp",
+      "categories": [
+        "bangla-channel"
+      ],
+      "stream_url": null,
+      "stream_type": null,
+      "embed_url": "https://tvzz.jagobd.com/embed.php?u=green&#038;host=1",
       "status": "no_stream",
       "method": null,
       "error": null,
